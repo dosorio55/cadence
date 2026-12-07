@@ -1,8 +1,8 @@
-'use client'
-
+import { ArrowLeft01Icon, ArrowRight01Icon, Tick02Icon } from '@hugeicons/core-free-icons'
+import { HugeiconsIcon } from '@hugeicons/react'
 import { Link } from 'react-router-dom'
-import { useState } from 'react'
 import { Button } from '@/components/ui/button'
+import { Popover, PopoverContent, PopoverTitle, PopoverTrigger } from '@/components/ui/popover'
 
 export function StageNavigation({
   previousHref,
@@ -15,42 +15,55 @@ export function StageNavigation({
   stageOrder: number
   totalStages: number
 }) {
-  const [finished, setFinished] = useState(false)
-
   return (
-    <footer className="sticky bottom-0 z-10 border-t border-border bg-surface px-4 py-3 sm:px-6">
-      {finished && (
-        <div role="status" className="mb-4 border-b border-border pb-4">
-          <p className="text-body font-semibold">Llegaste al final del recorrido.</p>
-          <p className="mt-1 text-caption text-muted-foreground">
-            Puedes repetir cualquier etapa. Este repaso no acredita dominio ni guarda progreso.
-          </p>
-          <Button variant="link" className="mt-2" render={<Link to="/" />} nativeButton={false}>
-            Volver a la biblioteca
-          </Button>
-        </div>
+    <nav aria-label="Navegar etapas" className="flex shrink-0 items-center gap-2">
+      <Button
+        variant="ghost"
+        size="icon"
+        render={<Link to={previousHref ?? '/'} />}
+        nativeButton={false}
+        aria-label={previousHref ? 'Etapa anterior' : 'Volver a la biblioteca'}
+        title={previousHref ? 'Etapa anterior' : 'Volver a la biblioteca'}
+      >
+        <HugeiconsIcon icon={ArrowLeft01Icon} strokeWidth={2} aria-hidden="true" />
+      </Button>
+      <span
+        className="whitespace-nowrap font-mono text-caption"
+        aria-label={`Etapa ${stageOrder} de ${totalStages}`}
+      >
+        {stageOrder}/{totalStages}
+      </span>
+      {nextHref ? (
+        <Button
+          variant="ghost"
+          size="icon"
+          render={<Link to={nextHref} />}
+          nativeButton={false}
+          aria-label="Siguiente etapa"
+          title="Siguiente etapa"
+        >
+          <HugeiconsIcon icon={ArrowRight01Icon} strokeWidth={2} aria-hidden="true" />
+        </Button>
+      ) : (
+        <Popover>
+          <PopoverTrigger
+            render={<Button variant="ghost" size="icon" />}
+            aria-label="Terminar repaso"
+            title="Terminar repaso"
+          >
+            <HugeiconsIcon icon={Tick02Icon} strokeWidth={2} aria-hidden="true" />
+          </PopoverTrigger>
+          <PopoverContent side="top" align="end" className="p-4">
+            <PopoverTitle>Llegaste al final del recorrido.</PopoverTitle>
+            <p className="text-caption text-muted-foreground">
+              Puedes repetir cualquier etapa. Este repaso no acredita dominio ni guarda progreso.
+            </p>
+            <Button variant="link" render={<Link to="/" />} nativeButton={false}>
+              Volver a la biblioteca
+            </Button>
+          </PopoverContent>
+        </Popover>
       )}
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        {previousHref ? (
-          <Button variant="outline" render={<Link to={previousHref} />} nativeButton={false}>
-            ← Anterior
-          </Button>
-        ) : (
-          <Button variant="outline" render={<Link to="/" />} nativeButton={false}>
-            Biblioteca
-          </Button>
-        )}
-        <p className="font-mono text-caption text-muted-foreground">
-          Etapa {stageOrder} / {totalStages}
-        </p>
-        {nextHref ? (
-          <Button render={<Link to={nextHref} />} nativeButton={false}>
-            Siguiente etapa →
-          </Button>
-        ) : (
-          <Button onClick={() => setFinished(true)}>Terminar repaso</Button>
-        )}
-      </div>
-    </footer>
+    </nav>
   )
 }

@@ -1,7 +1,11 @@
-import { Link } from 'react-router-dom'
+import { Link, useMatch } from 'react-router-dom'
 import { ThemeToggle } from './theme-toggle'
 
 export function AppHeader() {
+  const lessonRoute = useMatch('/lessons/:lessonId')
+
+  if (lessonRoute) return null
+
   return (
     <header className="border-b border-border bg-surface">
       <div className="flex w-full flex-wrap items-center justify-between gap-4 px-4 py-3 sm:px-6">

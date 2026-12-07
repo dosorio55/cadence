@@ -70,7 +70,7 @@ export default function Home({ categories }: { categories: CurriculumLibrary }) 
                           Habilidad: {lesson.skill.name}
                         </p>
                         <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-caption">
-                          <Badge variant="outline">Dificultad {lesson.difficulty}/5</Badge>
+                          <Badge variant="outline">Dificultad {lesson.difficulty}</Badge>
                           <span className="font-semibold text-primary">
                             Abrir lección <span aria-hidden="true">→</span>
                           </span>

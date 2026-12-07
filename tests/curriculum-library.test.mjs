@@ -11,7 +11,7 @@ test('lists all approved lessons in category order with available lesson links',
   const listedLessons = library.flatMap((category) => category.lessons)
 
   assert.equal(library.length, 6)
-  assert.equal(listedLessons.length, 90)
+  assert.equal(listedLessons.length, 91)
   assert.deepEqual(
     library.map((category) => category.id),
     [...categories].sort((a, b) => a.order - b.order).map((category) => category.id)
@@ -29,7 +29,7 @@ test('lists all approved lessons in category order with available lesson links',
       .filter((lesson) => categorySkills.includes(lesson.primarySkillId))
       .sort((a, b) => a.orderInCategory - b.orderInCategory)
 
-    assert.equal(category.lessons.length, 15)
+    assert.equal(category.lessons.length, category.id === 'cat-accompaniment' ? 16 : 15)
     assert.deepEqual(
       category.lessons.map((lesson) => lesson.id),
       expected.map((lesson) => lesson.id)

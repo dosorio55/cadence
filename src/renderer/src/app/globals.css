@@ -199,3 +199,117 @@
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
 }
+
+@layer components {
+  .lesson-page {
+    display: flex;
+    width: 100%;
+    height: 100dvh;
+    min-height: 700px;
+    flex: none;
+    flex-direction: column;
+  }
+
+  .lesson-workspace,
+  .lesson-center,
+  .lesson-player,
+  .lesson-music {
+    display: flex;
+    min-width: 0;
+    min-height: 0;
+    flex: 1;
+  }
+
+  .lesson-center,
+  .lesson-player,
+  .lesson-music {
+    flex-direction: column;
+  }
+
+  .lesson-panel {
+    min-height: 0;
+    flex-shrink: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 1rem;
+    background: var(--surface);
+  }
+
+  .lesson-stages {
+    width: 15rem;
+    border-right: 1px solid var(--border);
+  }
+
+  .lesson-guidance {
+    width: 20rem;
+    border-left: 1px solid var(--border);
+  }
+
+  .lesson-music {
+    gap: 0.75rem;
+    padding: 0.75rem 1rem 0;
+  }
+
+  .lesson-piano {
+    display: flex;
+    min-height: 0;
+    flex: 1;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .lesson-piano-scroll {
+    display: flex;
+    min-height: 300px;
+    flex: 1;
+    flex-direction: column;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-panel);
+    background: var(--surface);
+  }
+
+  .lesson-piano-surface {
+    display: flex;
+    width: 100%;
+    min-height: 280px;
+    flex: 1;
+    flex-direction: column;
+  }
+
+  .lesson-roll-frame {
+    position: relative;
+    min-height: 180px;
+    flex: 1;
+  }
+
+  .lesson-roll {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .lesson-keyboard {
+    display: block;
+    width: 100%;
+    height: 100px;
+    flex-shrink: 0;
+  }
+
+  .lesson-dock {
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 639px) {
+    .lesson-page {
+      min-height: 760px;
+    }
+
+    .lesson-music {
+      padding-inline: 0.75rem;
+    }
+  }
+}

@@ -18817,5 +18817,1346 @@
     "function": "I",
     "startBeat": 28,
     "durationBeats": 4
+  },
+  {
+    "id": "chord-accompaniment-016-01-001",
+    "progressionId": "prog-accompaniment-016-01-primary",
+    "order": 1,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 0,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-01-002",
+    "progressionId": "prog-accompaniment-016-01-primary",
+    "order": 2,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 2,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-01-003",
+    "progressionId": "prog-accompaniment-016-01-primary",
+    "order": 3,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 4,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-01-004",
+    "progressionId": "prog-accompaniment-016-01-primary",
+    "order": 4,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 6,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-01-005",
+    "progressionId": "prog-accompaniment-016-01-primary",
+    "order": 5,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 8,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-01-006",
+    "progressionId": "prog-accompaniment-016-01-primary",
+    "order": 6,
+    "symbol": "D♭13",
+    "function": "subV13/I",
+    "startBeat": 10,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-01-007",
+    "progressionId": "prog-accompaniment-016-01-primary",
+    "order": 7,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 12,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-01-008",
+    "progressionId": "prog-accompaniment-016-01-primary",
+    "order": 8,
+    "symbol": "E7alt",
+    "function": "V7alt/vi",
+    "startBeat": 14,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-01-009",
+    "progressionId": "prog-accompaniment-016-01-primary",
+    "order": 9,
+    "symbol": "Am9",
+    "function": "vi9",
+    "startBeat": 16,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-01-010",
+    "progressionId": "prog-accompaniment-016-01-primary",
+    "order": 10,
+    "symbol": "D13(♯11)",
+    "function": "II13(♯11) → ii",
+    "startBeat": 18,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-01-011",
+    "progressionId": "prog-accompaniment-016-01-primary",
+    "order": 11,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 20,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-01-012",
+    "progressionId": "prog-accompaniment-016-01-primary",
+    "order": 12,
+    "symbol": "G7alt",
+    "function": "V7alt",
+    "startBeat": 22,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-01-013",
+    "progressionId": "prog-accompaniment-016-01-primary",
+    "order": 13,
+    "symbol": "C6/9",
+    "function": "I6/9",
+    "startBeat": 24,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-01-014",
+    "progressionId": "prog-accompaniment-016-01-primary",
+    "order": 14,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 26,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-01-015",
+    "progressionId": "prog-accompaniment-016-01-primary",
+    "order": 15,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 28,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-01-016",
+    "progressionId": "prog-accompaniment-016-01-primary",
+    "order": 16,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 30,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-02-001",
+    "progressionId": "prog-accompaniment-016-02-primary",
+    "order": 1,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 0,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-02-002",
+    "progressionId": "prog-accompaniment-016-02-primary",
+    "order": 2,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 2,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-02-003",
+    "progressionId": "prog-accompaniment-016-02-primary",
+    "order": 3,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 4,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-02-004",
+    "progressionId": "prog-accompaniment-016-02-primary",
+    "order": 4,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 6,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-02-005",
+    "progressionId": "prog-accompaniment-016-02-primary",
+    "order": 5,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 8,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-02-006",
+    "progressionId": "prog-accompaniment-016-02-primary",
+    "order": 6,
+    "symbol": "D♭13",
+    "function": "subV13/I",
+    "startBeat": 10,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-02-007",
+    "progressionId": "prog-accompaniment-016-02-primary",
+    "order": 7,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 12,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-02-008",
+    "progressionId": "prog-accompaniment-016-02-primary",
+    "order": 8,
+    "symbol": "E7alt",
+    "function": "V7alt/vi",
+    "startBeat": 14,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-02-009",
+    "progressionId": "prog-accompaniment-016-02-primary",
+    "order": 9,
+    "symbol": "Am9",
+    "function": "vi9",
+    "startBeat": 16,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-02-010",
+    "progressionId": "prog-accompaniment-016-02-primary",
+    "order": 10,
+    "symbol": "D13(♯11)",
+    "function": "II13(♯11) → ii",
+    "startBeat": 18,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-02-011",
+    "progressionId": "prog-accompaniment-016-02-primary",
+    "order": 11,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 20,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-02-012",
+    "progressionId": "prog-accompaniment-016-02-primary",
+    "order": 12,
+    "symbol": "G7alt",
+    "function": "V7alt",
+    "startBeat": 22,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-02-013",
+    "progressionId": "prog-accompaniment-016-02-primary",
+    "order": 13,
+    "symbol": "C6/9",
+    "function": "I6/9",
+    "startBeat": 24,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-02-014",
+    "progressionId": "prog-accompaniment-016-02-primary",
+    "order": 14,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 26,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-02-015",
+    "progressionId": "prog-accompaniment-016-02-primary",
+    "order": 15,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 28,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-02-016",
+    "progressionId": "prog-accompaniment-016-02-primary",
+    "order": 16,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 30,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-03-001",
+    "progressionId": "prog-accompaniment-016-03-primary",
+    "order": 1,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 0,
+    "durationBeats": 1.6666666666666667
+  },
+  {
+    "id": "chord-accompaniment-016-03-002",
+    "progressionId": "prog-accompaniment-016-03-primary",
+    "order": 2,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 1.6666666666666667,
+    "durationBeats": 2.333333333333333
+  },
+  {
+    "id": "chord-accompaniment-016-03-003",
+    "progressionId": "prog-accompaniment-016-03-primary",
+    "order": 3,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 4,
+    "durationBeats": 1.666666666666667
+  },
+  {
+    "id": "chord-accompaniment-016-03-004",
+    "progressionId": "prog-accompaniment-016-03-primary",
+    "order": 4,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 5.666666666666667,
+    "durationBeats": 2.333333333333333
+  },
+  {
+    "id": "chord-accompaniment-016-03-005",
+    "progressionId": "prog-accompaniment-016-03-primary",
+    "order": 5,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 8,
+    "durationBeats": 1.666666666666666
+  },
+  {
+    "id": "chord-accompaniment-016-03-006",
+    "progressionId": "prog-accompaniment-016-03-primary",
+    "order": 6,
+    "symbol": "D♭13",
+    "function": "subV13/I",
+    "startBeat": 9.666666666666666,
+    "durationBeats": 2.333333333333334
+  },
+  {
+    "id": "chord-accompaniment-016-03-007",
+    "progressionId": "prog-accompaniment-016-03-primary",
+    "order": 7,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 12,
+    "durationBeats": 1.666666666666666
+  },
+  {
+    "id": "chord-accompaniment-016-03-008",
+    "progressionId": "prog-accompaniment-016-03-primary",
+    "order": 8,
+    "symbol": "E7alt",
+    "function": "V7alt/vi",
+    "startBeat": 13.666666666666666,
+    "durationBeats": 2.333333333333334
+  },
+  {
+    "id": "chord-accompaniment-016-03-009",
+    "progressionId": "prog-accompaniment-016-03-primary",
+    "order": 9,
+    "symbol": "Am9",
+    "function": "vi9",
+    "startBeat": 16,
+    "durationBeats": 1.6666666666666679
+  },
+  {
+    "id": "chord-accompaniment-016-03-010",
+    "progressionId": "prog-accompaniment-016-03-primary",
+    "order": 10,
+    "symbol": "D13(♯11)",
+    "function": "II13(♯11) → ii",
+    "startBeat": 17.666666666666668,
+    "durationBeats": 2.333333333333332
+  },
+  {
+    "id": "chord-accompaniment-016-03-011",
+    "progressionId": "prog-accompaniment-016-03-primary",
+    "order": 11,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 20,
+    "durationBeats": 1.6666666666666679
+  },
+  {
+    "id": "chord-accompaniment-016-03-012",
+    "progressionId": "prog-accompaniment-016-03-primary",
+    "order": 12,
+    "symbol": "G7alt",
+    "function": "V7alt",
+    "startBeat": 21.666666666666668,
+    "durationBeats": 2.333333333333332
+  },
+  {
+    "id": "chord-accompaniment-016-03-013",
+    "progressionId": "prog-accompaniment-016-03-primary",
+    "order": 13,
+    "symbol": "C6/9",
+    "function": "I6/9",
+    "startBeat": 24,
+    "durationBeats": 1.6666666666666679
+  },
+  {
+    "id": "chord-accompaniment-016-03-014",
+    "progressionId": "prog-accompaniment-016-03-primary",
+    "order": 14,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 25.666666666666668,
+    "durationBeats": 2.333333333333332
+  },
+  {
+    "id": "chord-accompaniment-016-03-015",
+    "progressionId": "prog-accompaniment-016-03-primary",
+    "order": 15,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 28,
+    "durationBeats": 1.6666666666666679
+  },
+  {
+    "id": "chord-accompaniment-016-03-016",
+    "progressionId": "prog-accompaniment-016-03-primary",
+    "order": 16,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 29.666666666666668,
+    "durationBeats": 2.333333333333332
+  },
+  {
+    "id": "chord-accompaniment-016-04-001",
+    "progressionId": "prog-accompaniment-016-04-primary",
+    "order": 1,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 0,
+    "durationBeats": 1.6666666666666667
+  },
+  {
+    "id": "chord-accompaniment-016-04-002",
+    "progressionId": "prog-accompaniment-016-04-primary",
+    "order": 2,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 1.6666666666666667,
+    "durationBeats": 2.333333333333333
+  },
+  {
+    "id": "chord-accompaniment-016-04-003",
+    "progressionId": "prog-accompaniment-016-04-primary",
+    "order": 3,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 4,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-04-004",
+    "progressionId": "prog-accompaniment-016-04-primary",
+    "order": 4,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 6,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-04-005",
+    "progressionId": "prog-accompaniment-016-04-primary",
+    "order": 5,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 8,
+    "durationBeats": 1.666666666666666
+  },
+  {
+    "id": "chord-accompaniment-016-04-006",
+    "progressionId": "prog-accompaniment-016-04-primary",
+    "order": 6,
+    "symbol": "D♭13",
+    "function": "subV13/I",
+    "startBeat": 9.666666666666666,
+    "durationBeats": 2.333333333333334
+  },
+  {
+    "id": "chord-accompaniment-016-04-007",
+    "progressionId": "prog-accompaniment-016-04-primary",
+    "order": 7,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 12,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-04-008",
+    "progressionId": "prog-accompaniment-016-04-primary",
+    "order": 8,
+    "symbol": "E7alt",
+    "function": "V7alt/vi",
+    "startBeat": 14,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-04-009",
+    "progressionId": "prog-accompaniment-016-04-primary",
+    "order": 9,
+    "symbol": "Am9",
+    "function": "vi9",
+    "startBeat": 16,
+    "durationBeats": 1.6666666666666679
+  },
+  {
+    "id": "chord-accompaniment-016-04-010",
+    "progressionId": "prog-accompaniment-016-04-primary",
+    "order": 10,
+    "symbol": "D13(♯11)",
+    "function": "II13(♯11) → ii",
+    "startBeat": 17.666666666666668,
+    "durationBeats": 2.333333333333332
+  },
+  {
+    "id": "chord-accompaniment-016-04-011",
+    "progressionId": "prog-accompaniment-016-04-primary",
+    "order": 11,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 20,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-04-012",
+    "progressionId": "prog-accompaniment-016-04-primary",
+    "order": 12,
+    "symbol": "G7alt",
+    "function": "V7alt",
+    "startBeat": 22,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-04-013",
+    "progressionId": "prog-accompaniment-016-04-primary",
+    "order": 13,
+    "symbol": "C6/9",
+    "function": "I6/9",
+    "startBeat": 24,
+    "durationBeats": 1.6666666666666679
+  },
+  {
+    "id": "chord-accompaniment-016-04-014",
+    "progressionId": "prog-accompaniment-016-04-primary",
+    "order": 14,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 25.666666666666668,
+    "durationBeats": 2.333333333333332
+  },
+  {
+    "id": "chord-accompaniment-016-04-015",
+    "progressionId": "prog-accompaniment-016-04-primary",
+    "order": 15,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 28,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-04-016",
+    "progressionId": "prog-accompaniment-016-04-primary",
+    "order": 16,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 30,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-05-001",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 1,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 0,
+    "durationBeats": 1.6666666666666667
+  },
+  {
+    "id": "chord-accompaniment-016-05-002",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 2,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 1.6666666666666667,
+    "durationBeats": 2.333333333333333
+  },
+  {
+    "id": "chord-accompaniment-016-05-003",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 3,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 4,
+    "durationBeats": 1.333333333333334
+  },
+  {
+    "id": "chord-accompaniment-016-05-004",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 4,
+    "symbol": "Cmaj13",
+    "function": "Imaj13",
+    "startBeat": 5.333333333333334,
+    "durationBeats": 0.6666666666666661
+  },
+  {
+    "id": "chord-accompaniment-016-05-005",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 5,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 6,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-05-006",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 6,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 8,
+    "durationBeats": 1.666666666666666
+  },
+  {
+    "id": "chord-accompaniment-016-05-007",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 7,
+    "symbol": "D♭13",
+    "function": "subV13/I",
+    "startBeat": 9.666666666666666,
+    "durationBeats": 2.333333333333334
+  },
+  {
+    "id": "chord-accompaniment-016-05-008",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 8,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 12,
+    "durationBeats": 1.3333333333333321
+  },
+  {
+    "id": "chord-accompaniment-016-05-009",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 9,
+    "symbol": "Cmaj13",
+    "function": "Imaj13",
+    "startBeat": 13.333333333333332,
+    "durationBeats": 0.6666666666666679
+  },
+  {
+    "id": "chord-accompaniment-016-05-010",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 10,
+    "symbol": "E7alt",
+    "function": "V7alt/vi",
+    "startBeat": 14,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-05-011",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 11,
+    "symbol": "Am9",
+    "function": "vi9",
+    "startBeat": 16,
+    "durationBeats": 1.6666666666666679
+  },
+  {
+    "id": "chord-accompaniment-016-05-012",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 12,
+    "symbol": "D13(♯11)",
+    "function": "II13(♯11) → ii",
+    "startBeat": 17.666666666666668,
+    "durationBeats": 2.333333333333332
+  },
+  {
+    "id": "chord-accompaniment-016-05-013",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 13,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 20,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-05-014",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 14,
+    "symbol": "G7alt",
+    "function": "V7alt",
+    "startBeat": 22,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-05-015",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 15,
+    "symbol": "C6/9",
+    "function": "I6/9",
+    "startBeat": 24,
+    "durationBeats": 1.6666666666666679
+  },
+  {
+    "id": "chord-accompaniment-016-05-016",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 16,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 25.666666666666668,
+    "durationBeats": 2.333333333333332
+  },
+  {
+    "id": "chord-accompaniment-016-05-017",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 17,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 28,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-05-018",
+    "progressionId": "prog-accompaniment-016-05-primary",
+    "order": 18,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 30,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-001",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 1,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 0,
+    "durationBeats": 1.6666666666666667
+  },
+  {
+    "id": "chord-accompaniment-016-06-002",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 2,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 1.6666666666666667,
+    "durationBeats": 2.333333333333333
+  },
+  {
+    "id": "chord-accompaniment-016-06-003",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 3,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 4,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-004",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 4,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 6,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-005",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 5,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 8,
+    "durationBeats": 1.666666666666666
+  },
+  {
+    "id": "chord-accompaniment-016-06-006",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 6,
+    "symbol": "D♭13",
+    "function": "subV13/I",
+    "startBeat": 9.666666666666666,
+    "durationBeats": 2.333333333333334
+  },
+  {
+    "id": "chord-accompaniment-016-06-007",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 7,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 12,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-008",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 8,
+    "symbol": "E7alt",
+    "function": "V7alt/vi",
+    "startBeat": 14,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-009",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 9,
+    "symbol": "Am9",
+    "function": "vi9",
+    "startBeat": 16,
+    "durationBeats": 1.6666666666666679
+  },
+  {
+    "id": "chord-accompaniment-016-06-010",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 10,
+    "symbol": "D13(♯11)",
+    "function": "II13(♯11) → ii",
+    "startBeat": 17.666666666666668,
+    "durationBeats": 2.333333333333332
+  },
+  {
+    "id": "chord-accompaniment-016-06-011",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 11,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 20,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-012",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 12,
+    "symbol": "G7alt",
+    "function": "V7alt",
+    "startBeat": 22,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-013",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 13,
+    "symbol": "C6/9",
+    "function": "I6/9",
+    "startBeat": 24,
+    "durationBeats": 1.6666666666666679
+  },
+  {
+    "id": "chord-accompaniment-016-06-014",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 14,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 25.666666666666668,
+    "durationBeats": 2.333333333333332
+  },
+  {
+    "id": "chord-accompaniment-016-06-015",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 15,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 28,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-016",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 16,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 30,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-017",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 17,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 32,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-018",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 18,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 34,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-019",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 19,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 36,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-020",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 20,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 38,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-021",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 21,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 40,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-022",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 22,
+    "symbol": "D♭13",
+    "function": "subV13/I",
+    "startBeat": 42,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-023",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 23,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 44,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-024",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 24,
+    "symbol": "E7alt",
+    "function": "V7alt/vi",
+    "startBeat": 46,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-025",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 25,
+    "symbol": "Am9",
+    "function": "vi9",
+    "startBeat": 48,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-026",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 26,
+    "symbol": "D13(♯11)",
+    "function": "II13(♯11) → ii",
+    "startBeat": 50,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-027",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 27,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 52,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-028",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 28,
+    "symbol": "G7alt",
+    "function": "V7alt",
+    "startBeat": 54,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-029",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 29,
+    "symbol": "C6/9",
+    "function": "I6/9",
+    "startBeat": 56,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-030",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 30,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 58,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-031",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 31,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 60,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-032",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 32,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 62,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-033",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 33,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 64,
+    "durationBeats": 1.6666666666666714
+  },
+  {
+    "id": "chord-accompaniment-016-06-034",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 34,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 65.66666666666667,
+    "durationBeats": 2.3333333333333286
+  },
+  {
+    "id": "chord-accompaniment-016-06-035",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 35,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 68,
+    "durationBeats": 1.3333333333333428
+  },
+  {
+    "id": "chord-accompaniment-016-06-036",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 36,
+    "symbol": "Cmaj13",
+    "function": "Imaj13",
+    "startBeat": 69.33333333333334,
+    "durationBeats": 0.6666666666666572
+  },
+  {
+    "id": "chord-accompaniment-016-06-037",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 37,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 70,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-038",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 38,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 72,
+    "durationBeats": 1.6666666666666714
+  },
+  {
+    "id": "chord-accompaniment-016-06-039",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 39,
+    "symbol": "D♭13",
+    "function": "subV13/I",
+    "startBeat": 73.66666666666667,
+    "durationBeats": 2.3333333333333286
+  },
+  {
+    "id": "chord-accompaniment-016-06-040",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 40,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 76,
+    "durationBeats": 1.3333333333333428
+  },
+  {
+    "id": "chord-accompaniment-016-06-041",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 41,
+    "symbol": "Cmaj13",
+    "function": "Imaj13",
+    "startBeat": 77.33333333333334,
+    "durationBeats": 0.6666666666666572
+  },
+  {
+    "id": "chord-accompaniment-016-06-042",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 42,
+    "symbol": "E7alt",
+    "function": "V7alt/vi",
+    "startBeat": 78,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-043",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 43,
+    "symbol": "Am9",
+    "function": "vi9",
+    "startBeat": 80,
+    "durationBeats": 1.6666666666666714
+  },
+  {
+    "id": "chord-accompaniment-016-06-044",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 44,
+    "symbol": "D13(♯11)",
+    "function": "II13(♯11) → ii",
+    "startBeat": 81.66666666666667,
+    "durationBeats": 2.3333333333333286
+  },
+  {
+    "id": "chord-accompaniment-016-06-045",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 45,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 84,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-046",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 46,
+    "symbol": "G7alt",
+    "function": "V7alt",
+    "startBeat": 86,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-047",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 47,
+    "symbol": "C6/9",
+    "function": "I6/9",
+    "startBeat": 88,
+    "durationBeats": 1.6666666666666714
+  },
+  {
+    "id": "chord-accompaniment-016-06-048",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 48,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 89.66666666666667,
+    "durationBeats": 2.3333333333333286
+  },
+  {
+    "id": "chord-accompaniment-016-06-049",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 49,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 92,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-050",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 50,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 94,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-051",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 51,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 96,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-052",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 52,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 98,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-053",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 53,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 100,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-054",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 54,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 102,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-055",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 55,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 104,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-056",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 56,
+    "symbol": "D♭13",
+    "function": "subV13/I",
+    "startBeat": 106,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-057",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 57,
+    "symbol": "Cmaj9",
+    "function": "Imaj9",
+    "startBeat": 108,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-058",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 58,
+    "symbol": "E7alt",
+    "function": "V7alt/vi",
+    "startBeat": 110,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-059",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 59,
+    "symbol": "Am9",
+    "function": "vi9",
+    "startBeat": 112,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-060",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 60,
+    "symbol": "D13(♯11)",
+    "function": "II13(♯11) → ii",
+    "startBeat": 114,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-061",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 61,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 116,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-062",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 62,
+    "symbol": "G7alt",
+    "function": "V7alt",
+    "startBeat": 118,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-063",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 63,
+    "symbol": "C6/9",
+    "function": "I6/9",
+    "startBeat": 120,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-064",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 64,
+    "symbol": "A7alt",
+    "function": "V7alt/ii",
+    "startBeat": 122,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-065",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 65,
+    "symbol": "Dm9",
+    "function": "ii9",
+    "startBeat": 124,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-066",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 66,
+    "symbol": "G13(♭9)",
+    "function": "V13(♭9)",
+    "startBeat": 126,
+    "durationBeats": 2
+  },
+  {
+    "id": "chord-accompaniment-016-06-067",
+    "progressionId": "prog-accompaniment-016-06-primary",
+    "order": 67,
+    "symbol": "C6/9",
+    "function": "I6/9",
+    "startBeat": 128,
+    "durationBeats": 4
   }
 ]
