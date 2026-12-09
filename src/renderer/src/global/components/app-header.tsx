@@ -4,7 +4,9 @@ import { ThemeToggle } from './theme-toggle'
 export function AppHeader() {
   const lessonRoute = useMatch('/lessons/:lessonId')
 
-  if (lessonRoute) return null
+  const freePlayRoute = useMatch('/free-play')
+
+  if (lessonRoute || freePlayRoute) return null
 
   return (
     <header className="border-b border-border bg-surface">
@@ -26,6 +28,9 @@ export function AppHeader() {
         <div className="flex items-center gap-4">
           <Link to="/analyze" className="text-body text-muted-foreground hover:text-foreground">
             Analizar acordes
+          </Link>
+          <Link to="/free-play" className="text-body text-muted-foreground hover:text-foreground">
+            Práctica libre
           </Link>
           <ThemeToggle />
         </div>

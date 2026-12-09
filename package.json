@@ -43,6 +43,7 @@
     "@fontsource/inter": "^5.0.0",
     "@fontsource/geist-sans": "^5.0.0",
     "@fontsource/geist-mono": "^5.0.0",
+    "@tonaljs/chord-detect": "^4.12.0",
     "tone": "^15.1.22"
   },
   "devDependencies": {

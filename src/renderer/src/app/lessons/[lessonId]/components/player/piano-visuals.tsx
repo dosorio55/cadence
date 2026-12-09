@@ -1,4 +1,5 @@
 import { useId, useMemo } from 'react'
+import { PianoKeyboard } from '@/components/piano-keyboard'
 import type { Progression } from '../../types'
 import {
   getBeatGrid,
@@ -48,7 +49,15 @@ export function PianoVisuals({
   )
   const keysByPitch = useMemo(() => new Map(keys.map((key) => [key.midi, key])), [keys])
   const activeNotes = progression.notes.filter((note) => isNoteActive(note, beat, sounding))
-  const activePitches = [...new Set(activeNotes.map((note) => note.midi))].sort((a, b) => a - b)
+  const highlights = new Map<number, ReturnType<typeof handRole>>()
+
+  for (const note of activeNotes) {
+    if (!highlights.has(note.midi)) {
+      highlights.set(note.midi, handRole(note.hand))
+    }
+  }
+
+  const activePitches = [...highlights.keys()].sort((a, b) => a - b)
   const grid = getBeatGrid(
     beat,
     progression.timeSignature.numerator,
@@ -164,55 +173,13 @@ export function PianoVisuals({
                 </span>
               ))}
           </div>
-          <svg
-            role="img"
-            aria-labelledby={`${id}-keyboard-title ${id}-keyboard-description`}
-            viewBox={`0 0 ${width} 100`}
-            className="lesson-keyboard"
-            preserveAspectRatio="none"
-          >
-            <title id={`${id}-keyboard-title`}>{`Teclado de piano: ${progression.title}`}</title>
-            <desc id={`${id}-keyboard-description`}>
-              Teclado completo de 88 teclas, alineado con las notas del piano roll. Las teclas se
-              iluminan según la mano mientras suena el ejemplo; las etiquetas indican cada do.
-            </desc>
-            {[...keys.filter((key) => !key.black), ...keys.filter((key) => key.black)].map(
-              (key) => {
-                const active = activeNotes.find((note) => note.midi === key.midi)
-
-                return (
-                  <g key={key.midi}>
-                    <rect
-                      x={key.x}
-                      y={0}
-                      width={key.width}
-                      height={key.black ? 62 : 98}
-                      fill={
-                        active
-                          ? handRole(active.hand).fill
-                          : key.black
-                            ? 'var(--piano-black)'
-                            : 'var(--piano-white)'
-                      }
-                      stroke="var(--border)"
-                      style={{ rx: 'var(--radius-control)' }}
-                    />
-                    {key.midi % 12 === 0 && (
-                      <text
-                        x={key.x + key.width / 2}
-                        y={86}
-                        textAnchor="middle"
-                        fill={active ? handRole(active.hand).foreground : 'var(--piano-key-label)'}
-                        className="font-mono text-label"
-                      >
-                        {pitchName(key.midi)}
-                      </text>
-                    )}
-                  </g>
-                )
-              }
-            )}
-          </svg>
+          <PianoKeyboard
+            keys={keys}
+            width={width}
+            title={`Teclado de piano: ${progression.title}`}
+            description="Teclado completo de 88 teclas, alineado con las notas del piano roll. Las teclas se iluminan según la mano mientras suena el ejemplo; las etiquetas indican cada do."
+            highlights={highlights}
+          />
         </div>
       </div>
       <p className="sr-only" aria-live="off">

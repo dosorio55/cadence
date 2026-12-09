@@ -1,4 +1,4 @@
-import { useCallback } from 'react'
+import { lazy, Suspense, useCallback } from 'react'
 import { HashRouter, Route, Routes, useParams, useSearchParams } from 'react-router-dom'
 import Home from './app/page'
 import AnalyzePage from './app/analyze/page'
@@ -10,6 +10,7 @@ import { LoadError } from './global/components/load-error'
 import { useApiData } from './lib/use-api-data'
 
 const loadLibrary = () => window.api.getCurriculumLibrary()
+const FreePlayPage = lazy(() => import('./app/free-play/page'))
 
 function HomeRoute() {
   const { state, retry } = useApiData(loadLibrary)
@@ -78,6 +79,20 @@ export default function App() {
       <Routes>
         <Route path="/" element={<HomeRoute />} />
         <Route path="/analyze" element={<AnalyzePage />} />
+        <Route
+          path="/free-play"
+          element={
+            <Suspense
+              fallback={
+                <p className="px-4 py-8" role="status">
+                  Cargando práctica libre…
+                </p>
+              }
+            >
+              <FreePlayPage />
+            </Suspense>
+          }
+        />
         <Route path="/lessons/:lessonId" element={<LessonRoute />} />
         <Route path="*" element={<LessonNotFound />} />
       </Routes>
