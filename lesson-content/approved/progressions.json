@@ -7234,5 +7234,113 @@
     "totalBars": 8,
     "description": "Balada en 4/4 a 68 negras por minuto: un compás de entrada, tres de idea, tres de respuesta y uno de cierre. Raíces izquierdas y melodía derecha realizan parcialmente la armonía indicada; no son voicings completos. Las notas finales duran dos negras y ambas manos callan de 30 a 32.",
     "loopable": false
+  },
+  {
+    "id": "prog-accompaniment-016-01-primary",
+    "stageId": "stage-accompaniment-016-01",
+    "kind": "primary",
+    "order": 1,
+    "title": "Nivel 10 — Oír las tensiones y conectar",
+    "keyTonic": "C",
+    "keyMode": "major",
+    "style": "jazz",
+    "bpm": 80,
+    "timeSignature": {
+      "numerator": 4,
+      "denominator": 4
+    },
+    "totalBars": 8,
+    "description": "Cinco notas por ataque, con tercera y séptima en la izquierda y tensiones en la derecha. No hay fundamental añadida: es comping para bajista. El ejemplo base no tiene contratiempos todavía. Escucha las resoluciones, no solo la densidad.",
+    "loopable": true
+  },
+  {
+    "id": "prog-accompaniment-016-02-primary",
+    "stageId": "stage-accompaniment-016-02",
+    "kind": "primary",
+    "order": 1,
+    "title": "Nivel 11 — Separar las manos",
+    "keyTonic": "C",
+    "keyMode": "major",
+    "style": "jazz",
+    "bpm": 80,
+    "timeSignature": {
+      "numerator": 4,
+      "denominator": 4
+    },
+    "totalBars": 8,
+    "description": "La armonía cambia con las notas guía en 1 y 3; los colores llegan después. El & está a dos tercios de la negra. La mano izquierda sostiene y la derecha articula corta: son tareas distintas sobre el mismo reloj.",
+    "loopable": true
+  },
+  {
+    "id": "prog-accompaniment-016-03-primary",
+    "stageId": "stage-accompaniment-016-03",
+    "kind": "primary",
+    "order": 1,
+    "title": "Nivel 12 — Anticipar la segunda armonía",
+    "keyTonic": "C",
+    "keyMode": "major",
+    "style": "jazz",
+    "bpm": 85,
+    "timeSignature": {
+      "numerator": 4,
+      "denominator": 4
+    },
+    "totalBars": 8,
+    "description": "Aquí sí cambia el plan armónico: el segundo acorde empieza en 2&, no en 3. Las tarjetas de acordes siguen esa anticipación. La primera disposición se corta antes para no superponer dos armonías. El & está a dos tercios de la negra.",
+    "loopable": true
+  },
+  {
+    "id": "prog-accompaniment-016-04-primary",
+    "stageId": "stage-accompaniment-016-04",
+    "kind": "primary",
+    "order": 1,
+    "title": "Nivel 13 — Construir frases de comping",
+    "keyTonic": "C",
+    "keyMode": "major",
+    "style": "jazz",
+    "bpm": 90,
+    "timeSignature": {
+      "numerator": 4,
+      "denominator": 4
+    },
+    "totalBars": 8,
+    "description": "Los ataques repetidos del segundo acorde son más suaves. Los compases pares dejan vacío el uno y retrasan el cambio audible a 3&. Durante el silencio las tarjetas mantienen el plan armónico; no obligan a atacar. Evita acentuar cada evento por igual.",
+    "loopable": true
+  },
+  {
+    "id": "prog-accompaniment-016-05-primary",
+    "stageId": "stage-accompaniment-016-05",
+    "kind": "primary",
+    "order": 1,
+    "title": "Nivel 14 — Mover la voz superior",
+    "keyTonic": "C",
+    "keyMode": "major",
+    "style": "jazz",
+    "bpm": 100,
+    "timeSignature": {
+      "numerator": 4,
+      "denominator": 4
+    },
+    "totalBars": 8,
+    "description": "Solo cambian las primeras apariciones elegidas. Dm9 comienza con E4–A4–C5 y mueve la voz superior a D5. Cmaj9 comienza con D4–G4–B4 y mueve arriba a A4: como la izquierda conserva B3, el resultado es Cmaj13, no C6/9. El cambio de color aparece también en las tarjetas.",
+    "loopable": true
+  },
+  {
+    "id": "prog-accompaniment-016-06-primary",
+    "stageId": "stage-accompaniment-016-06",
+    "kind": "primary",
+    "order": 1,
+    "title": "Nivel 15 — Acompañar con autonomía",
+    "keyTonic": "C",
+    "keyMode": "major",
+    "style": "jazz",
+    "bpm": 115,
+    "timeSignature": {
+      "numerator": 4,
+      "denominator": 4
+    },
+    "totalBars": 33,
+    "description": "El ejemplo es una referencia de 33 compases: cuatro vueltas de ocho y un compás final de C6/9. Varía ataques, anticipaciones, dinámica y voz superior; deja en silencio el compás 19 (tercer compás de la tercera vuelta) y reentra en el 20. La cuarta vuelta reduce densidad antes del cierre. No copies la referencia como única respuesta: crea otra forma con las mismas restricciones. La reproducción no se repite automáticamente.",
+    "loopable": false
   }
 ]

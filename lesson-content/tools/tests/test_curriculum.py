@@ -111,6 +111,27 @@ class CurriculumTests(unittest.TestCase):
         errors, _ = curriculum.validate(self.directory, 'global')
         self.assertTrue(any('cat-empty: global requiere 4-6 skills (hay 0)' in error for error in errors))
 
+    def test_additional_lesson_accepts_advanced_difficulty_but_requires_contiguous_order(self):
+        data = fixture()
+        extra = {**data['lessons'][0], 'id': 'lesson-advanced', 'orderInCategory': 16}
+        data['lessons'].append(extra)
+
+        for difficulty in (10, 15):
+            extra['difficulty'] = difficulty
+            self.write_data(data)
+            errors, _ = curriculum.validate(self.directory, 'batch')
+            self.assertEqual(errors, [])
+
+        extra['difficulty'] = 16
+        self.write_data(data)
+        errors, _ = curriculum.validate(self.directory, 'batch')
+        self.assertTrue(any('maximum of 15' in error for error in errors))
+
+        extra.update(difficulty=10, orderInCategory=17)
+        self.write_data(data)
+        errors, _ = curriculum.validate(self.directory, 'batch')
+        self.assertTrue(any('orden correlativo' in error for error in errors))
+
     def test_reject_duplicate_json_keys_and_non_finite_numbers(self):
         path = self.directory / 'categories.json'
         path.write_text('[{"id":"cat-x","id":"again"}]')

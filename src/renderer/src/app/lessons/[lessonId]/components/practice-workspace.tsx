@@ -1,5 +1,3 @@
-'use client'
-
 import {
   PanelLeftCloseIcon,
   PanelLeftOpenIcon,
@@ -7,117 +5,162 @@ import {
   PanelRightOpenIcon
 } from '@hugeicons/core-free-icons'
 import { HugeiconsIcon } from '@hugeicons/react'
-import { type ReactNode, useState } from 'react'
+import { type ReactNode, useState, useSyncExternalStore } from 'react'
 import { Button } from '@/components/ui/button'
-import { Collapsible, CollapsibleContent } from '@/components/ui/collapsible'
+import {
+  Sheet,
+  SheetContent,
+  SheetDescription,
+  SheetHeader,
+  SheetTitle
+} from '@/components/ui/sheet'
+
+function subscribeToWidth(onChange: () => void) {
+  const query = window.matchMedia('(min-width: 1024px)')
+  query.addEventListener('change', onChange)
+  return () => query.removeEventListener('change', onChange)
+}
+
+function isWide() {
+  return window.matchMedia('(min-width: 1024px)').matches
+}
 
 export function PracticeWorkspace({
   stages,
   guidance,
+  heading,
   children
 }: {
   stages: ReactNode
   guidance: ReactNode
+  heading: ReactNode
   children: ReactNode
 }) {
-  const [showStages, setShowStages] = useState(true)
+  const wide = useSyncExternalStore(subscribeToWidth, isWide, () => true)
+  const [showStages, setShowStages] = useState(wide)
   const [showGuidance, setShowGuidance] = useState(false)
+  const [mobilePanel, setMobilePanel] = useState<'stages' | 'guidance' | null>(null)
+
+  const stagesOpen = wide ? showStages : mobilePanel === 'stages'
+  const guidanceOpen = wide ? showGuidance : mobilePanel === 'guidance'
+
+  function closeMobilePanel(event: React.MouseEvent<HTMLElement>) {
+    if ((event.target as HTMLElement).closest('a')) setMobilePanel(null)
+  }
 
   return (
-    <div className="flex flex-1 flex-col lg:flex-row">
-      <Collapsible
-        open={showStages}
-        onOpenChange={setShowStages}
-        className="order-1 shrink-0 lg:flex lg:flex-col"
-      >
-        <CollapsibleContent
+    <div className="lesson-workspace">
+      {wide && (
+        <aside
+          hidden={!showStages}
           id="lesson-stages"
-          keepMounted
-          className="border-b border-border bg-surface lg:flex-1 lg:border-r lg:border-b-0"
+          aria-label="Etapas de la lección"
+          className="lesson-panel lesson-stages"
         >
-          <aside className="p-4 lg:w-60">
-            <div className="mb-4 flex items-center justify-between gap-3">
-              <h2 className="font-mono text-label uppercase tracking-widest text-muted-foreground">
-                El recorrido
-              </h2>
-              <Button
-                variant="ghost"
-                size="icon"
-                aria-label="Ocultar etapas"
-                title="Ocultar etapas"
-                aria-expanded={showStages}
-                aria-controls="lesson-stages"
-                onClick={() => setShowStages(false)}
-              >
-                <HugeiconsIcon icon={PanelLeftCloseIcon} strokeWidth={2} aria-hidden="true" />
-              </Button>
-            </div>
-            {stages}
-          </aside>
-        </CollapsibleContent>
-      </Collapsible>
-      <div className="relative order-3 flex min-w-0 flex-1 flex-col lg:order-2">
-        {!showStages && (
+          <div className="mb-3 flex items-center justify-between gap-3">
+            <h2 className="font-mono text-label uppercase tracking-widest text-muted-foreground">
+              El recorrido
+            </h2>
+            <Button
+              variant="ghost"
+              size="icon"
+              aria-label="Ocultar etapas"
+              title="Ocultar etapas"
+              onClick={() => setShowStages(false)}
+            >
+              <HugeiconsIcon icon={PanelLeftCloseIcon} strokeWidth={2} aria-hidden="true" />
+            </Button>
+          </div>
+          {stages}
+        </aside>
+      )}
+      <div className="lesson-center">
+        <header className="flex shrink-0 items-start gap-3 border-b border-border px-3 py-3 sm:px-4">
           <Button
-            variant="outline"
+            variant="ghost"
             size="icon"
-            className="absolute top-3 left-3 z-10 bg-surface shadow-sm"
-            aria-label="Mostrar etapas"
-            title="Mostrar etapas"
-            aria-expanded={showStages}
+            aria-label={stagesOpen ? 'Ocultar etapas' : 'Mostrar etapas'}
+            title={stagesOpen ? 'Ocultar etapas' : 'Mostrar etapas'}
+            aria-expanded={stagesOpen}
             aria-controls="lesson-stages"
-            onClick={() => setShowStages(true)}
+            onClick={() => (wide ? setShowStages(!showStages) : setMobilePanel('stages'))}
           >
-            <HugeiconsIcon icon={PanelLeftOpenIcon} strokeWidth={2} aria-hidden="true" />
+            <HugeiconsIcon
+              icon={stagesOpen ? PanelLeftCloseIcon : PanelLeftOpenIcon}
+              strokeWidth={2}
+              aria-hidden="true"
+            />
           </Button>
-        )}
-        {!showGuidance && (
+          {heading}
           <Button
-            variant="outline"
-            size="icon"
-            className="absolute top-3 right-3 z-10 bg-surface shadow-sm"
-            aria-label="Abrir guía de práctica"
-            title="Abrir guía de práctica"
-            aria-expanded={showGuidance}
+            variant="ghost"
+            aria-label="Guía e instrucciones completas"
+            title="Guía e instrucciones completas"
+            aria-expanded={guidanceOpen}
             aria-controls="lesson-guidance"
-            onClick={() => setShowGuidance(true)}
+            onClick={() => (wide ? setShowGuidance(!showGuidance) : setMobilePanel('guidance'))}
           >
-            <HugeiconsIcon icon={PanelRightOpenIcon} strokeWidth={2} aria-hidden="true" />
+            <HugeiconsIcon
+              icon={guidanceOpen ? PanelRightCloseIcon : PanelRightOpenIcon}
+              strokeWidth={2}
+              aria-hidden="true"
+            />
+            <span className="hidden sm:inline">Guía</span>
           </Button>
-        )}
+        </header>
         {children}
       </div>
-      <Collapsible
-        open={showGuidance}
-        onOpenChange={setShowGuidance}
-        className="order-2 shrink-0 lg:order-3 lg:flex lg:flex-col"
-      >
-        <CollapsibleContent
+      {wide && (
+        <aside
+          hidden={!showGuidance}
           id="lesson-guidance"
-          keepMounted
-          className="border-b border-border bg-surface lg:flex-1 lg:border-b-0 lg:border-l"
+          aria-label="Guía de práctica"
+          className="lesson-panel lesson-guidance"
         >
-          <aside className="space-y-6 p-5 lg:w-80">
-            <div className="flex items-center justify-between gap-3">
-              <h2 className="font-mono text-label uppercase tracking-widest text-primary">
-                Guía de práctica
-              </h2>
-              <Button
-                variant="ghost"
-                size="icon"
-                aria-label="Ocultar guía"
-                title="Ocultar guía"
-                aria-expanded={showGuidance}
-                aria-controls="lesson-guidance"
-                onClick={() => setShowGuidance(false)}
-              >
-                <HugeiconsIcon icon={PanelRightCloseIcon} strokeWidth={2} aria-hidden="true" />
-              </Button>
-            </div>
-            {guidance}
-          </aside>
-        </CollapsibleContent>
-      </Collapsible>
+          <div className="mb-4 flex items-center justify-between gap-3">
+            <h2 className="font-mono text-label uppercase tracking-widest text-primary">
+              Guía de práctica
+            </h2>
+            <Button
+              variant="ghost"
+              size="icon"
+              aria-label="Ocultar guía"
+              title="Ocultar guía"
+              onClick={() => setShowGuidance(false)}
+            >
+              <HugeiconsIcon icon={PanelRightCloseIcon} strokeWidth={2} aria-hidden="true" />
+            </Button>
+          </div>
+          <div className="space-y-6">{guidance}</div>
+        </aside>
+      )}
+      {!wide &&
+        (['stages', 'guidance'] as const).map((panel) => (
+          <Sheet
+            key={panel}
+            open={mobilePanel === panel}
+            onOpenChange={(open) => {
+              if (!open) setMobilePanel(null)
+            }}
+          >
+            <SheetContent
+              keepMounted
+              side={panel === 'stages' ? 'left' : 'right'}
+              className="overflow-y-auto"
+              onClick={closeMobilePanel}
+            >
+              <SheetHeader>
+                <SheetTitle>{panel === 'stages' ? 'El recorrido' : 'Guía de práctica'}</SheetTitle>
+                <SheetDescription>
+                  Panel de la lección. El área del piano permanece detrás.
+                </SheetDescription>
+              </SheetHeader>
+              <div id={`lesson-${panel}`} className="space-y-6 px-5 pb-6">
+                {panel === 'stages' ? stages : guidance}
+              </div>
+            </SheetContent>
+          </Sheet>
+        ))}
     </div>
   )
 }

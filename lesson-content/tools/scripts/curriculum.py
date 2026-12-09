@@ -44,7 +44,7 @@ def schema_specs():
         'lessons': record({
             'id': identifier, 'primarySkillId': identifier,
             'orderInCategory': positive, 'title': text,
-            'difficulty': {'type': 'integer', 'minimum': 1, 'maximum': 5},
+            'difficulty': {'type': 'integer', 'minimum': 1, 'maximum': 15},
             'goal': text, 'introMd': text,
             'prerequisiteLessonIds': {
                 'type': 'array', 'items': identifier, 'uniqueItems': True,
@@ -218,8 +218,8 @@ def validate(directory, mode):
         ordered = sorted(lesson['orderInCategory'] for lesson in lessons_by_category[category['id']])
         if len(ordered) != len(set(ordered)):
             errors.append(f"{category['id']}: orderInCategory duplicado")
-        if mode != 'design' and ordered != list(range(1, 16)):
-            errors.append(f"{category['id']}: {mode} requiere 15 lessons ordenadas 1-15 (hay {len(ordered)})")
+        if mode != 'design' and (len(ordered) < 15 or ordered != list(range(1, len(ordered) + 1))):
+            errors.append(f"{category['id']}: {mode} requiere al menos 15 lessons con orden correlativo desde 1 (hay {len(ordered)})")
 
     prerequisites = {lesson['id']: lesson['prerequisiteLessonIds'] for lesson in entities['lessons']}
     visiting, visited = set(), set()
@@ -246,7 +246,6 @@ def validate(directory, mode):
             errors.append(f"stage {stage['id']}: lesson inexistente")
         stages_by_lesson[stage['lessonId']].append(stage)
 
-    # Global coverage checks all 90 lessons, including those with zero stages.
     coverage_lessons = [lesson['id'] for lesson in entities['lessons']] if mode == 'global' else list(stages_by_lesson)
     for lesson_id in coverage_lessons:
         lesson_stages = sorted(stages_by_lesson[lesson_id], key=lambda stage: stage['order'])

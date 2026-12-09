@@ -5961,5 +5961,96 @@
     ],
     "simplifyHint": "Cuenta cuatro negras por compás; practica la izquierda sola y añade únicamente las notas derechas escritas. No es un ejercicio de 6/8 ni requiere swing.",
     "extendHint": "Sin añadir notas ni cambiar la forma, prueba un balance alternativo que preserve los ataques, las duraciones y el silencio final; explica qué mano calla en cada pausa."
+  },
+  {
+    "id": "stage-accompaniment-016-01",
+    "lessonId": "lesson-accompaniment-016",
+    "order": 1,
+    "title": "Nivel 10 — Oír las tensiones y conectar",
+    "explanationMd": "Cinco notas por ataque, con tercera y séptima en la izquierda y tensiones en la derecha. No hay fundamental añadida: es comping para bajista. El ejemplo base no tiene contratiempos todavía. Escucha las resoluciones, no solo la densidad.",
+    "task": "Toca los dos acordes de cada compás en 1 y 3 a 80 BPM, sosteniendo casi hasta el siguiente. Escucha especialmente A7alt → Dm9, D♭13 → Cmaj9 y E7alt → Am9.",
+    "changeFromPrevious": "Presentación del mapa armónico con tensiones.",
+    "successCriteria": [
+      "Reconozco la tercera y séptima y las tensiones de cada disposición.",
+      "Enlazo los cambios sin detenerme ni usar pedal para ocultarlos."
+    ],
+    "simplifyHint": "Baja a 60–80 BPM y trabaja dos compases; separa las manos antes de reunirlas. Conserva las tensiones escritas.",
+    "extendHint": "Acompaña una frase cantada sobre el mismo mapa y responde solo en sus huecos; mantén las resoluciones y la forma."
+  },
+  {
+    "id": "stage-accompaniment-016-02",
+    "lessonId": "lesson-accompaniment-016",
+    "order": 2,
+    "title": "Nivel 11 — Separar las manos",
+    "explanationMd": "La armonía cambia con las notas guía en 1 y 3; los colores llegan después. El & está a dos tercios de la negra. La mano izquierda sostiene y la derecha articula corta: son tareas distintas sobre el mismo reloj.",
+    "task": "Sostén las notas guía izquierdas desde 1 y 3. La derecha responde, breve, en 1& y 3& con swing; no arrastres la izquierda hacia el contratiempo.",
+    "changeFromPrevious": "La derecha se retrasa respecto a las notas guía sostenidas.",
+    "successCriteria": [
+      "La izquierda entra en 1 y 3 sin seguir el retraso de la derecha.",
+      "Los contratiempos tienen swing estable y una articulación breve."
+    ],
+    "simplifyHint": "Baja a 60–80 BPM y trabaja dos compases; separa las manos antes de reunirlas. Conserva las tensiones escritas.",
+    "extendHint": "Acompaña una frase cantada sobre el mismo mapa y responde solo en sus huecos; mantén las resoluciones y la forma."
+  },
+  {
+    "id": "stage-accompaniment-016-03",
+    "lessonId": "lesson-accompaniment-016",
+    "order": 3,
+    "title": "Nivel 12 — Anticipar la segunda armonía",
+    "explanationMd": "Aquí sí cambia el plan armónico: el segundo acorde empieza en 2&, no en 3. Las tarjetas de acordes siguen esa anticipación. La primera disposición se corta antes para no superponer dos armonías. El & está a dos tercios de la negra.",
+    "task": "Entra con ambas manos en 1 y adelanta el segundo acorde a 2& con swing. Sostenlo atravesando 3 sin reatacar; alterna una vuelta normal y una anticipada.",
+    "changeFromPrevious": "El segundo acorde y ambas manos se adelantan de 3 a 2&.",
+    "successCriteria": [
+      "El segundo acorde suena en 2& y no vuelve a atacarse en 3.",
+      "Distingo la vuelta anticipada de la vuelta base sin cambiar el tempo."
+    ],
+    "simplifyHint": "Baja a 60–80 BPM y trabaja dos compases; separa las manos antes de reunirlas. Conserva las tensiones escritas.",
+    "extendHint": "Acompaña una frase cantada sobre el mismo mapa y responde solo en sus huecos; mantén las resoluciones y la forma."
+  },
+  {
+    "id": "stage-accompaniment-016-04",
+    "lessonId": "lesson-accompaniment-016",
+    "order": 4,
+    "title": "Nivel 13 — Construir frases de comping",
+    "explanationMd": "Los ataques repetidos del segundo acorde son más suaves. Los compases pares dejan vacío el uno y retrasan el cambio audible a 3&. Durante el silencio las tarjetas mantienen el plan armónico; no obligan a atacar. Evita acentuar cada evento por igual.",
+    "task": "Alterna: compases impares, primer acorde en 1 y segundo en 2& y 4; pares, primer acorde en 1& y segundo en 3&. Corta antes del tiempo 1 de los pares y deja el silencio.",
+    "changeFromPrevious": "Se alternan dos frases rítmicas con silencios y reataques suaves.",
+    "successCriteria": [
+      "El uno de los compases pares queda realmente en silencio.",
+      "Fraseo en dos compases y hago más suaves los ataques repetidos."
+    ],
+    "simplifyHint": "Baja a 60–80 BPM y trabaja dos compases; separa las manos antes de reunirlas. Conserva las tensiones escritas.",
+    "extendHint": "Acompaña una frase cantada sobre el mismo mapa y responde solo en sus huecos; mantén las resoluciones y la forma."
+  },
+  {
+    "id": "stage-accompaniment-016-05",
+    "lessonId": "lesson-accompaniment-016",
+    "order": 5,
+    "title": "Nivel 14 — Mover la voz superior",
+    "explanationMd": "Solo cambian las primeras apariciones elegidas. Dm9 comienza con E4–A4–C5 y mueve la voz superior a D5. Cmaj9 comienza con D4–G4–B4 y mueve arriba a A4: como la izquierda conserva B3, el resultado es Cmaj13, no C6/9. El cambio de color aparece también en las tarjetas.",
+    "task": "Conserva el patrón anterior. En los Dm9 de los compases 1 y 3 mueve arriba C5 → D5; en los Cmaj9 de 2 y 4 mueve B4 → A4, sin retrasar el siguiente acorde.",
+    "changeFromPrevious": "La voz superior cambia dentro del acorde y añade el color de trecena mayor.",
+    "successCriteria": [
+      "La voz superior se mueve sin arrastrar las otras voces ni el cambio de acorde.",
+      "Escucho la diferencia entre Cmaj9 y Cmaj13 sin confundirla con C6/9."
+    ],
+    "simplifyHint": "Baja a 60–80 BPM y trabaja dos compases; separa las manos antes de reunirlas. Conserva las tensiones escritas.",
+    "extendHint": "Acompaña una frase cantada sobre el mismo mapa y responde solo en sus huecos; mantén las resoluciones y la forma."
+  },
+  {
+    "id": "stage-accompaniment-016-06",
+    "lessonId": "lesson-accompaniment-016",
+    "order": 6,
+    "title": "Nivel 15 — Acompañar con autonomía",
+    "explanationMd": "El ejemplo es una referencia de 33 compases: cuatro vueltas de ocho y un compás final de C6/9. Varía ataques, anticipaciones, dinámica y voz superior; deja en silencio el compás 19 (tercer compás de la tercera vuelta) y reentra en el 20. La cuarta vuelta reduce densidad antes del cierre. No copies la referencia como única respuesta: crea otra forma con las mismas restricciones. La reproducción no se repite automáticamente.",
+    "task": "Haz cuatro vueltas a 110–120 BPM: presenta una idea, responde con menos ataques, desarrolla con anticipaciones y voz superior, y reduce para cerrar en C6/9. Deja un compás entero de silencio y vuelve en la armonía correcta.",
+    "changeFromPrevious": "El material se organiza en cuatro vueltas contrastantes y un cierre real.",
+    "successCriteria": [
+      "Sostengo cuatro vueltas a 110–120 BPM sin repetir un patrón más de dos compases seguidos.",
+      "Dejo un compás completo de silencio, cuento y vuelvo al acorde correcto.",
+      "Construyo desarrollo, reducción y cierre, en vez de tocar siempre con la misma densidad."
+    ],
+    "simplifyHint": "Baja a 60–80 BPM y trabaja dos compases; separa las manos antes de reunirlas. Conserva las tensiones escritas.",
+    "extendHint": "Acompaña una frase cantada sobre el mismo mapa y responde solo en sus huecos; mantén las resoluciones y la forma."
   }
 ]

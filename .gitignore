@@ -8,7 +8,6 @@ out
 *.sqlite
 *.sqlite-shm
 *.sqlite-wal
-!lesson-content/examples/curriculum.sqlite
 lesson-content/.venv/
 __pycache__/
 python/.venv/
